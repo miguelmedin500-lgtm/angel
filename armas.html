@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>WEB GUN</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #111;
+    color: white;
+}
+
+/* MENÚ */
+nav {
+    background: #222;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #4CAF50;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* CATÁLOGO */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #4CAF50;
+}
+
+/* BOTÓN FLOTANTE */
+.boton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* CAMPO DE ENTRENAMIENTO */
+#entrenamiento {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    text-align: center;
+    padding-top: 100px;
+}
+
+#entrenamiento button {
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ -->
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio">
+<h1>Bienvenido 🎮</h1>
+</section>
+
+<!-- CATÁLOGO -->
+<section id="catalogo">
+<h1>Catálogo</h1>
+
+<div class="catalogo">
+
+<div class="card">
+<img src="img/ak47.jpg">
+<h2>AK-47</h2>
+<p>Counter-Strike</p>
+</div>
+
+<div class="card">
+<img src="img/m4a1.jpg">
+<h2>M4A1</h2>
+<p>Call of Duty</p>
+</div>
+
+<div class="card">
+<img src="img/awp.jpg">
+<h2>AWP</h2>
+<p>Counter-Strike</p>
+</div>
+
+<div class="card">
+<img src="img/scar.jpg">
+<h2>Scar</h2>
+<p>Fortnite</p>
+</div>
+
+<div class="card">
+<img src="img/r-301.jpg">
+<h2>R-301</h2>
+<p>Apex Legends</p>
+</div>
+
+<div class="card">
+<img src="img/Vandal.jpg">
+<h2>Vandal</h2>
+<p>Valorant</p>
+</div>
+
+<div class="card">
+<img src="img/phantom.jpg">
+<h2>Phantom</h2>
+<p>Valorant</p>
+</div>
+
+<div class="card">
+<img src="img/Peacekeeper.jpg">
+<h2>Peacekeeper</h2>
+<p>Apex Legends</p>
+</div>
+
+<div class="card">
+<img src="img/desert eagle.jpg">
+<h2>Desert Eagle</h2>
+<p>Call of Duty</p>
+</div>
+
+<div class="card">
+<img src="img/saprtan laser.jpg">
+<h2>Spartan Laser</h2>
+<p>Halo</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<h1>Contacto</h1>
+<input type="text" placeholder="Nombre"><br>
+<textarea placeholder="Mensaje"></textarea><br>
+<button onclick="alert('Enviado')">Enviar</button>
+</section>
+
+<!-- BOTÓN -->
+<div class="boton" onclick="abrir()">🎯</div>
+
+<!-- CAMPO DE ENTRENAMIENTO -->
+<div id="entrenamiento">
+<h1>Campo de Entrenamiento 🎯</h1>
+<p>Próximamente aquí podrás practicar</p>
+<button onclick="cerrar()">Salir</button>
+</div>
+
+<script>
+function abrir() {
+    document.getElementById("entrenamiento").style.display = "block";
+}
+
+function cerrar() {
+    document.getElementById("entrenamiento").style.display = "none";
+}
+</script>
+
+</body>
+</html>
